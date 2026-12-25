@@ -34,7 +34,7 @@ model = dict(
             simam_e_lambda=1e-4,
             simam_res_scale=0.25,
             use_tmr=True,
-            tmr_alpha=1.0,
+            tmr_alpha=0.1,
             tmr_cfg=dict(kernels=(3, 3, 3), upsample=False),
         ),
         loss_decode=dict(
